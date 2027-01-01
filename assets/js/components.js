@@ -260,7 +260,7 @@
               <a href="${pageHref('about')}">About &amp; FAQ</a>
               <a href="${pageHref('chat')}">Support chat</a>
               <a href="${pageHref('login')}">Customer sign in</a>
-              <a href="${adminHref('login')}">Admin portal</a>
+              <a href="${adminHref('index')}">Admin portal</a>
             </div>
             <div class="footer-col footer-col--contact">
               <h4>Visit us</h4>
