@@ -2,12 +2,7 @@
 
 ## Run locally
 
-Open `index.html` directly, or serve the folder:
-
-```powershell
-python -m http.server 5500 --bind 127.0.0.1
-# http://127.0.0.1:5500/
-```
+Open `index.html` directly
 
 ## Project structure
 
